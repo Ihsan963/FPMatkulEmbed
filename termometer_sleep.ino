@@ -56,12 +56,11 @@ void setup() {
   pinMode(PIN_BUTTON, INPUT_PULLUP);
 
   esp_sleep_wakeup_cause_t cause = esp_sleep_get_wakeup_cause();
-  Serial.printf("\nBoot ke-%lu, penyebab wake-up: %d (2 = EXT0 tombol)\n",
-                (unsigned long)bootCount, (int)cause);
+  Serial.printf("\nBoot ke-%lu (cause: %d)\n", (unsigned long)bootCount, (int)cause);
 
   Wire.begin(PIN_SDA, PIN_SCL);
   if (!display.begin(SSD1306_SWITCHCAPVCC, OLED_ADDR)) {
-    Serial.println("OLED Disconnect."); 
+    Serial.println("OLED Disconnect.");
     waitButtonRelease();
     goDeepSleep();
   }
@@ -97,8 +96,7 @@ void setup() {
   delay(SHOW_MS);
 
   if (tempC == DEVICE_DISCONNECTED_C) {
-    Serial.printf("Disconnect",
-                  (unsigned long)bootCount);
+    Serial.printf("Boot ke-%lu, sensor error\n", (unsigned long)bootCount);
   } else {
     Serial.printf("Boot ke-%lu, suhu: %.2f C\n", (unsigned long)bootCount, tempC);
   }
