@@ -61,7 +61,7 @@ void setup() {
 
   Wire.begin(PIN_SDA, PIN_SCL);
   if (!display.begin(SSD1306_SWITCHCAPVCC, OLED_ADDR)) {
-    Serial.println("OLED tidak ditemukan! Cek kabel SDA/SCL dan alamat 0x3C.");
+    Serial.println("OLED Disconnect."); 
     waitButtonRelease();
     goDeepSleep();
   }
@@ -97,7 +97,7 @@ void setup() {
   delay(SHOW_MS);
 
   if (tempC == DEVICE_DISCONNECTED_C) {
-    Serial.printf("Boot ke-%lu, sensor DS18B20 tidak terbaca. Cek resistor 4,7k dan kabel data.\n",
+    Serial.printf("Disconnect",
                   (unsigned long)bootCount);
   } else {
     Serial.printf("Boot ke-%lu, suhu: %.2f C\n", (unsigned long)bootCount, tempC);
