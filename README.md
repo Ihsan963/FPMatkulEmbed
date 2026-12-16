@@ -252,4 +252,4 @@ Terlihat dari `Boot ke-3` hingga `Boot ke-8`, sistem selalu berhasil membaca suh
 | ![OLED Mengukur](docs/oled-mengukur.jpg) | ![OLED Hasil Suhu](docs/oled-suhu.jpg) |
 
 ### Video Demo
-- Tautan video demo: `(https://drive.google.com/file/d/1KElmgjZKfW0a3a-NSyzRSPPJBie1Cuuz/view?usp=drivesdk)`
+- Tautan video demo: `https://drive.google.com/file/d/1KElmgjZKfW0a3a-NSyzRSPPJBie1Cuuz/view?usp=drivesdk`
