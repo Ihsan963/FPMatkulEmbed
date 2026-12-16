@@ -244,7 +244,7 @@ Terlihat dari `Boot ke-3` hingga `Boot ke-8`, sistem selalu berhasil membaca suh
 
 ### Foto Rangkaian Fisik
 <!-- Simpan gambar di folder docs/ lalu ubah nama filenya jika diperlukan -->
-![Foto Rangkaian Fisik](docs/foto-rangkaian.jpg)
+![Foto Rangkaian Fisik](docs/rangkaian.jpg)
 
 ### Tampilan OLED Saat Pengukuran & Hasil Suhu
 | Saat Mengukur (Light-Sleep) | Saat Menampilkan Suhu |
@@ -252,4 +252,4 @@ Terlihat dari `Boot ke-3` hingga `Boot ke-8`, sistem selalu berhasil membaca suh
 | ![OLED Mengukur](docs/oled-mengukur.jpg) | ![OLED Hasil Suhu](docs/oled-suhu.jpg) |
 
 ### Video Demo
-- Tautan video demo: `[Tambahkan link video demo di sini]`
+- Tautan video demo: `(https://drive.google.com/file/d/1KElmgjZKfW0a3a-NSyzRSPPJBie1Cuuz/view?usp=drivesdk)`
